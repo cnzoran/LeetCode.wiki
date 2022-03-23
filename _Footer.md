@@ -6,5 +6,4 @@
 
 ***
 
-1. Hot100
-> 🔥 LeetCode 热题 HOT 100
+* [🔥 LeetCode 热题 HOT 100](https://github.com/cnzoran/LeetCode/tree/master/Hot100)
